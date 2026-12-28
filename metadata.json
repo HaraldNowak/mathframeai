@@ -1,0 +1,6 @@
+{
+  "name": "Mathframe",
+  "description": "General interactive math plotter with an editable expression language (param := value; expressions), automatic 1D curve and 3D surface modes, 2D scalar fields, numerical derivatives, and root finding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
